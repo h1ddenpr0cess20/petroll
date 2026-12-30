@@ -1,20 +1,20 @@
-import archaeologist from 'madness-engine/characters/archaeologist';
-import cabbie from 'madness-engine/characters/cabbie';
-import { CAT_DEFS } from 'madness-engine/characters/cat';
-import corgi from 'madness-engine/characters/corgi';
-import dancer from 'madness-engine/characters/dancer';
-import gent from 'madness-engine/characters/gent';
-import hotdog from 'madness-engine/characters/hotdog';
-import nonna from 'madness-engine/characters/nonna';
-import pigeon from 'madness-engine/characters/pigeon';
-import poodle from 'madness-engine/characters/poodle';
-import rat from 'madness-engine/characters/rat';
-import robot from 'madness-engine/characters/robot';
-import security from 'madness-engine/characters/security';
-import skier from 'madness-engine/characters/skier';
-import superfan from 'madness-engine/characters/superfan';
-import tourist from 'madness-engine/characters/tourist';
-import yodeler from 'madness-engine/characters/yodeler';
+import archaeologist from 'madness-classics/characters/archaeologist';
+import cabbie from 'madness-classics/characters/cabbie';
+import { CAT_DEFS } from 'madness-classics/characters/cat';
+import corgi from 'madness-classics/characters/corgi';
+import dancer from 'madness-classics/characters/dancer';
+import gent from 'madness-classics/characters/gent';
+import hotdog from 'madness-classics/characters/hotdog';
+import nonna from 'madness-classics/characters/nonna';
+import pigeon from 'madness-classics/characters/pigeon';
+import poodle from 'madness-classics/characters/poodle';
+import rat from 'madness-classics/characters/rat';
+import robot from 'madness-classics/characters/robot';
+import security from 'madness-classics/characters/security';
+import skier from 'madness-classics/characters/skier';
+import superfan from 'madness-classics/characters/superfan';
+import tourist from 'madness-classics/characters/tourist';
+import yodeler from 'madness-classics/characters/yodeler';
 
 /**
  * The townsfolk, and the animals about town: rigged and sculpted, borrowed

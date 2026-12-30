@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import * as GFX from 'madness-engine/gfx';
 import { isFlat } from '../src/map.js';
 import { drawStructures, STRUCTURES } from '../src/structures.js';
-import { SURFACES } from 'madness-engine/textures/town/surfaces';
+import { SURFACES } from 'madness-classics/textures/town/surfaces';
 import { COLS, createTown, ROWS } from '../src/town.js';
 
 const town = createTown();

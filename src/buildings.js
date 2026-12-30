@@ -1,6 +1,6 @@
 import { createKit } from 'madness-engine/kit';
 import { linearRGB } from 'madness-engine/color';
-import { FACADES, WINDOW } from 'madness-engine/textures/town/paint';
+import { FACADES, WINDOW } from 'madness-classics/textures/town/paint';
 
 /**
  * What a building has besides its walls and roof (which the map draws):

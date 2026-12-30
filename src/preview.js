@@ -3,7 +3,7 @@ import { createKit } from 'madness-engine/kit';
 import { MODELS } from './models/index.js';
 import { bake, materialsOf } from 'madness-engine/models/legacy-bake';
 import { createStage } from './stage.js';
-import { mountWheels } from 'madness-engine/scenery/vehicles';
+import { mountWheels } from 'madness-classics/scenery/vehicles';
 
 /**
  * A turntable: the hamster in its ball by default, or any sculpted model
