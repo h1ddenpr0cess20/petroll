@@ -3,7 +3,7 @@ import { createHazards } from './hazards.js';
 import { createBoard, stepJobs } from './jobs.js';
 import { buildMap, DEPTH } from './map.js';
 import { BREAK_SPEED, createBall, placeBall, PUSH, stepBall, TOP_SPEED } from 'madness-engine/physics';
-import { surfaceOf } from 'madness-engine/textures/town/surfaces';
+import { surfaceOf } from 'madness-classics/textures/town/surfaces';
 import { createTown } from './town.js';
 import { createTraffic } from './traffic.js';
 import { groundAxes } from 'madness-engine/views/town';

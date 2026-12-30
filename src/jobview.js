@@ -7,7 +7,7 @@ import { hasWork, objective } from './jobs.js';
 import { model } from './models/library.js';
 import { rollSpin, turn } from 'madness-engine/physics';
 import { materialsOf } from 'madness-engine/models/legacy-bake';
-import { mountWheels } from 'madness-engine/scenery/vehicles';
+import { mountWheels } from 'madness-classics/scenery/vehicles';
 
 /**
  * The jobs and what there is to knock about, as they look:

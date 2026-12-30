@@ -1,6 +1,6 @@
 import { model } from './models/library.js';
 import { materialsOf } from 'madness-engine/models/legacy-bake';
-import { mountWheels } from 'madness-engine/scenery/vehicles';
+import { mountWheels } from 'madness-classics/scenery/vehicles';
 
 /**
  * The traffic: cars, trucks and tankers driving round the roads of the

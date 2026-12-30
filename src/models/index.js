@@ -1,7 +1,7 @@
-import { ODDS } from 'madness-engine/scenery/odds';
-import { OIL } from 'madness-engine/scenery/oil';
-import { STREET } from 'madness-engine/scenery/street';
-import { truckwheel, VEHICLES, wheel } from 'madness-engine/scenery/vehicles';
+import { ODDS } from 'madness-classics/scenery/odds';
+import { OIL } from 'madness-classics/scenery/oil';
+import { STREET } from 'madness-classics/scenery/street';
+import { truckwheel, VEHICLES, wheel } from 'madness-classics/scenery/vehicles';
 
 /** How much coarser than sculpted a model is meshed, by name: the seeds, a couple of hundred of them and tiny on screen. */
 const COARSE = { seed: 1.8 };
